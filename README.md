@@ -67,3 +67,4 @@ Unsupported methods on either URL return `405`. Invalid JSON or validation error
 `Issue` is the default. `CriticalIssue` and `LowPriorityIssue` override `describe()`. The view picks the class from `priority`, then always calls `validate()` and `describe()` the same way.
 
 That keeps the HTTP layer thin: it does not need to know how urgent copy is written. Adding another priority style is a new subclass, not more branching in the view. Persistence stays a list of dicts in `issues/files/issues.json`, which is enough for a local demo without wiring up a database.
+
